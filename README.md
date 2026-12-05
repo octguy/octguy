@@ -10,8 +10,8 @@ Hi guys , I'm **Tran Duc Thinh**. I'm a Software Engineer.
 
 🧘 Currently learning or working about something, maybe public, maybe private. Who knows? 
 
-## 📫 Contact Me on Social Media
+## 📫 Contact Me 👇
 
-[Linkedin][-1] | or  ✉️ heyiamthinh1003@gmail.com
+[Linkedin][-1]
 
 [-1]: https://www.linkedin.com/in/octguy31/
